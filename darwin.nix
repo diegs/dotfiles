@@ -28,7 +28,6 @@
       "antigravity-cli"
       "ghostty"
       "knockknock"
-      "mos"
       "music-decoy"
       "pearcleaner"
     ];
